@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Fonts */
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-fraunces);
+  --font-mono: var(--font-geist-mono);
+
+  /* Core palette (from yoyu.life) */
+  --color-background: #ffffff;
+  --color-foreground: #021902;
+
+  --color-ink: #021902;        /* near-black green, primary text */
+  --color-brand: #266616;      /* YoYu green */
+  --color-brand-dark: #1d5011;
+  --color-brand-deep: #043d24; /* deep forest green (footer / corporate) */
+
+  --color-cream: #f4f2e8;      /* Mind card / warm sand */
+  --color-sage: #f4f7f1;       /* Body card / pale green */
+  --color-sage-deep: #e8ebe4;
+  --color-lavender: #f3edff;   /* Spirit card */
+  --color-line: #e8ebe4;       /* hairline borders */
+
+  /* Pillar accents */
+  --color-mind: #266616;
+  --color-body: #2563eb;
+  --color-spirit: #7c3aed;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-ink);
+  font-family: var(--font-sans), Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Utility: hide scrollbar on horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Rich-text (blog content) */
+.prose-yoyu p {
+  margin-bottom: 1.15rem;
+  line-height: 1.75;
+}
+.prose-yoyu h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 2rem 0 0.75rem;
+}
